@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #381B4A;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #381B4A;
+}
+.div1{
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+    gap: 10px;
+    color: white;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.div2{
+    padding-right: 50px;
+}
+a{
+    text-decoration: none;
+    color:white;
+}
+a:hover{
+    color: #9B5BD9;
+}
+.background{
+    background-image: url(../imgs/home-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+}
+.over{
+    position: absolute;
+    top:0;
+    background-color: #00000051;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.text{
+    position: relative;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    z-index: 2;
+}
+h2{
+    font-size:17px;
+}
+span{
+    font-size: xx-large;
+}
+.learn{
+    background:#9B5BD9 ;
+    border: 0;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.contact{
+    background: #00000000;
+    border: 3px solid white;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.texts{
+   background-color:#381B4A; 
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+.asstr{
+ width: 300px;
+ height: 300px;   
+}
+h1{
+    color: #9B5BD9;
+}
+p{
+    color: white;
+}
+.more{
+    text-decoration: underline;
+}
+.more:hover{
+    color: white;
+}
+.discover{
+    margin-top: 20px;
+    text-align: center;
+    background-color:#381B4A;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.all{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.ui,.front,.cyber,.data,.flutter,.back{
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 3px solid #9B5BD9;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: all 0.5s;
+    padding: 5px;
+}
+.enroll{
+    background:#9B5BD9 ;
+    border: 0;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bolder;
+    cursor: pointer;
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+}
+.ui:hover,.front:hover,.cyber:hover,.data:hover,.flutter:hover,.back:hover{
+    transform: translateY(-10px);
+}
+hr{
+    border: none;
+    height: 2px;
+    background-color: #9B5BD9;
+}
+.cards{
+    margin-top: 20px;
+    background-color: #381B4A;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+.card1,.card2,.card3,.card4{
+    text-align: center;
+    border: 3px solid #9B5BD9;
+    padding: 10px;
+    width: 200px;
+    height: 150px;
+}
+.backee{
+    padding: 10px;
+    background-image: url(../imgs/contact-us-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+}
+input{
+    border-radius: 10px;
+    padding: 3px;
+    width: 100%;
+}
+.form{
+    width: 300px;
+}
+button[type="submit"]{
+    color: white   ;
+    border: 3px solid white;
+    background: #00000000;
+    border-radius: 10px;
+    padding: 10px;
+    width: 120px;
+    cursor: pointer;
+}
+.footer{
+    background: #9B5BD9;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+.support{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.account,.quicklink{
+    margin-top: 10px;
+}
+.acc{
+    display: flex;
+    flex-direction: column;
+}
